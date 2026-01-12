@@ -2,7 +2,7 @@ import java.util.Scanner;
 import java.util.ArrayList;
 import java.util.HashMap;
 
-class Main {
+class Encode {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter your string: ");
@@ -26,7 +26,7 @@ class Main {
         // 1. Convert to decimal values
         // 2. Map those decimal Values to alphabets
         String base64encodeWOPadding = binaryToIntegerToMapping(groupedSix, mapper);
-        
+
         // make the final OP a multiple of 4 by adding = as padding
         String finalBase64encode = base64encodeWOPadding;
         if (base64encodeWOPadding.length() % 4 != 0) {
