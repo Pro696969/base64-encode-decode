@@ -7,7 +7,7 @@ import java.util.Scanner;
 public class Decode {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        System.out.print("Enter base64 encoded string ");
+        System.out.print("Enter base64 encoded string: ");
         String base64 = sc.next();
 
         // trim the ==
@@ -93,7 +93,7 @@ public class Decode {
             }
             paddedBin.add(tmp);
         }
-        System.out.println("final padded bin is: " + paddedBin);
+        // System.out.println("final padded bin is: " + paddedBin);
         for (String b : paddedBin) {
             bin.append(b);
         }
